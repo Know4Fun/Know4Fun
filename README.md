@@ -18,7 +18,7 @@ The planner refreshes the dining options, reuses the hotel, transport, and sight
 
 *“Can you compare the second and third laptops?”* (translated from Chinese)
 
-The Python agent checks the model’s choices against the order of the cards on screen. In the test, a mock model picks laptops 1 and 3. The agent corrects the selection and sends the IDs for laptops 2 and 3 to the Java catalog over MCP.
+The Python agent checks the model’s choices against the order of the cards on screen. In the linked test, a mock model picks laptops 1 and 3. The agent corrects the selection and passes the IDs for laptops 2 and 3 to a mock catalog. The app uses MCP to call the Java catalog.
 
 `Python` `Java` `MCP` · [Compare by position (Chinese query)](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L423-L478) · [Timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
 
