@@ -10,17 +10,17 @@ I’m curious about what happens *after* the first answer. What if you change yo
 
 *“Same trip, but can we make all the meals vegetarian?”*
 
-The planner updates the dining options and reuses the hotel, transport, and sightseeing results that still fit. It streams progress as it goes and flags any constraints it can’t satisfy after five rounds.
+The planner refreshes the dining options, reuses the hotel, transport, and sightseeing results, and checks the itinerary again. It streams progress and flags any constraints it still can’t meet after five rounds.
 
-`Python` `FastAPI` `AIOS` · [Cache reuse test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_blackboard.py#L44-L80) · [Streaming test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_api.py#L38-L50)
+`Python` `FastAPI` `AIOS` · [Vegetarian follow-up test](https://github.com/Know4Fun/travel-navigator-aios/blob/e433308d25d644a43fdbf20a00c752bb0eb2ded6/tests/test_orchestrator_e2e.py#L13-L41) · [Cache reuse test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_blackboard.py#L44-L80) · [Streaming test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_api.py#L38-L50)
 
 ### 🛒 [Smart Shopping Copilot](https://github.com/Know4Fun/smart-shopping-copilot)
 
-*“Can you compare the second and third laptops?”*
+*“Can you compare the second and third laptops?”* (translated from Chinese)
 
-The Python agent gets product IDs and rankings from a Java catalog over MCP. That way, “the second one” means the second card on your screen.
+The Python agent checks the model’s choices against the order of the cards on screen. In the test, a mock model picks laptops 1 and 3. The agent corrects the selection and sends the IDs for laptops 2 and 3 to the Java catalog over MCP.
 
-`Python` `Java` `MCP` · [Tests for timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
+`Python` `Java` `MCP` · [Compare by position (Chinese query)](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L423-L478) · [Timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
 
 ### 📝 [Meeting Agent for Feishu](https://github.com/Know4Fun/dsh-super-agent-meeting/blob/main/README.en.md)
 
@@ -28,7 +28,7 @@ The Python agent gets product IDs and rankings from a Java catalog over MCP. Tha
 
 This prototype turns meeting transcripts into notes. The organizer can pick an action item, attach evidence of completion, and follow the review on a single Feishu card.
 
-`TypeScript` `DeepSeek Harness`
+`TypeScript` `DeepSeek Harness` · [Updating the same card](https://github.com/Know4Fun/dsh-super-agent-meeting/blob/2ca0d01e3fdf7e663ee4774d8020b1ec90c95585/tests/meeting.spec.ts#L118-L137)
 
 ## 📚 What I’m researching
 
