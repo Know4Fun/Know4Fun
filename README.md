@@ -14,6 +14,8 @@ If you change your meal preferences, why should a trip planner look up your hote
 
 A Python agent queries a Java catalog service over MCP to compare consumer electronics. The catalog supplies product IDs and ranking so the assistant’s recommendations stay in sync with the product cards on screen.
 
+[How the agent handles timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
+
 ### [Meeting Agent for Feishu](https://github.com/Know4Fun/dsh-super-agent-meeting/blob/main/README.en.md) · TypeScript, DeepSeek Harness
 
 This prototype turns meeting transcripts into structured notes. An organizer can pick an action item, submit evidence of completion, and track its review on the same Feishu card.
