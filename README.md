@@ -1,25 +1,35 @@
-# Hi, I'm Know4Fun
+# Hey, I’m Paul 👋
 
-I build AI agents and the backend services they rely on, mostly in Python and Java. I’m especially interested in what happens when a tool times out, a user changes their mind, or a task needs human review.
+I build **AI agents** and backend services, mostly in **Python** and **Java**.
 
-## Selected projects
+I’m curious about what happens *after* the first answer. What if you change your mind, a tool times out, or someone needs to sign off?
 
-### [Travel Navigator](https://github.com/Know4Fun/travel-navigator-aios) · Python, FastAPI, AIOS
+## 🛠️ What I’m building
 
-If you change your meal preferences, why should a trip planner look up your hotel again? Travel Navigator splits a trip into four parts and reuses the results that are still valid. It streams planning progress to the client and flags unresolved constraints when the agents reach their negotiation limit.
+### 🧭 [Travel Navigator](https://github.com/Know4Fun/travel-navigator-aios)
 
-[See the cache invalidation test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_blackboard.py#L44-L80) · [Explore the streaming API test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_api.py#L38-L50)
+*“Same trip, but can we make all the meals vegetarian?”*
 
-### [Smart Shopping Copilot](https://github.com/Know4Fun/smart-shopping-copilot) · Python, Java, MCP
+The planner updates the dining options and reuses the hotel, transport, and sightseeing results that still fit. It streams progress as it goes and flags any constraints it can’t satisfy after five rounds.
 
-A Python agent queries a Java catalog service over MCP to compare consumer electronics. The catalog supplies product IDs and ranking so the assistant’s recommendations stay in sync with the product cards on screen.
+`Python` `FastAPI` `AIOS` · [Cache reuse test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_blackboard.py#L44-L80) · [Streaming test](https://github.com/Know4Fun/travel-navigator-aios/blob/main/tests/test_api.py#L38-L50)
 
-[How the agent handles timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
+### 🛒 [Smart Shopping Copilot](https://github.com/Know4Fun/smart-shopping-copilot)
 
-### [Meeting Agent for Feishu](https://github.com/Know4Fun/dsh-super-agent-meeting/blob/main/README.en.md) · TypeScript, DeepSeek Harness
+*“Can you compare the second and third laptops?”*
 
-This prototype turns meeting transcripts into structured notes. An organizer can pick an action item, submit evidence of completion, and track its review on the same Feishu card.
+The Python agent gets product IDs and rankings from a Java catalog over MCP. That way, “the second one” means the second card on your screen.
 
-## Research
+`Python` `Java` `MCP` · [Tests for timeouts, cancellation, and tool limits](https://github.com/Know4Fun/smart-shopping-copilot/blob/174cadcfaab4b5aa1a9f367b87f28d442534c7f2/agent/tests/test_agent_api.py#L544-L729)
 
-I also work on educational AI, particularly how to identify where a student’s reasoning went wrong and how to use that information to choose the next exercise.
+### 📝 [Meeting Agent for Feishu](https://github.com/Know4Fun/dsh-super-agent-meeting/blob/main/README.en.md)
+
+*“We agreed on a next step. Did it get done?”*
+
+This prototype turns meeting transcripts into notes. The organizer can pick an action item, attach evidence of completion, and follow the review on a single Feishu card.
+
+`TypeScript` `DeepSeek Harness`
+
+## 📚 What I’m researching
+
+When a student gets a math problem wrong, can an AI tutor spot the step where their reasoning went off track and pick a useful exercise to try next?
